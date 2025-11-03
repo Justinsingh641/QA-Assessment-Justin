@@ -1,0 +1,18 @@
+{
+  "name": "qa_playwright_assessment_justin_singh",
+  "version": "1.0.0",
+  "description": "This repository contains automated Playwright tests and documents for the Practice Login Form.",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1"
+  }
+}
